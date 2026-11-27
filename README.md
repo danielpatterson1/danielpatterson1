@@ -1,11 +1,13 @@
 # Daniel Patterson
 
 **Healthcare Revenue Cycle & Financial Analytics · SQL · R · Python · Power BI**
+
 Tampa, FL · M.S. in Analytics (in progress), Georgia Tech · B.A. Economics & Econometrics, University of South Florida
 
 I build automated reporting and reconciliation pipelines that turn messy billing and payment data into tools finance and operations teams work from every day: ETL that ties out, exceptions routed to an owner, and dashboards that drill down to the accounts behind every number.
 
 **Open to:** healthcare revenue cycle, reimbursement, financial and BI analyst roles (remote or Tampa Bay).
+
 [LinkedIn](https://www.linkedin.com/in/daniel-patterson-b03a5718b) · [Portfolio](https://danielpatterson1.github.io/Daniel-Patterson-portfolio/) · dpatterson6575@gmail.com
 
 ## Impact highlights
