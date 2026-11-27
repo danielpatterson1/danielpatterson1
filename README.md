@@ -2,17 +2,19 @@
 
 **Healthcare Revenue Cycle & Financial Analytics · SQL · R · Python · Power BI**
 
-Tampa, FL · M.S. in Analytics (in progress), Georgia Tech · B.A. Economics & Econometrics, University of South Florida
+Business Process Analyst III, Encompass Health · Tampa, FL
+
+M.S. Analytics (in progress), Georgia Institute of Technology · B.A. Economics & Econometrics, University of South Florida
 
 I build automated reporting and reconciliation pipelines that turn messy billing and payment data into tools finance and operations teams work from every day: ETL that ties out, exceptions routed to an owner, and dashboards that drill down to the accounts behind every number.
 
-**Open to:** healthcare revenue cycle, reimbursement, financial and BI analyst roles (remote or Tampa Bay).
+**Areas of focus:** healthcare revenue cycle and reimbursement analytics, financial analysis, business intelligence and reporting automation.
 
-[LinkedIn](https://www.linkedin.com/in/daniel-patterson-b03a5718b) · [Portfolio](https://danielpatterson1.github.io/Daniel-Patterson-portfolio/) · dpatterson6575@gmail.com
+[LinkedIn](https://www.linkedin.com/in/daniel-patterson-b03a5718b) · [Portfolio](https://danielpatterson1.github.io/Daniel-Patterson-portfolio/) · [Résumé (PDF)](https://danielpatterson1.github.io/Daniel-Patterson-portfolio/Daniel_Patterson_Resume.pdf) · dpatterson6575@gmail.com
 
 ## Impact highlights
 
-* **$1M+ in write-off and recovery opportunities** identified through payment integrity analyses, each validated account by account with the owning team
+* **$1M+ in write-off value** identified through payment integrity analyses, each validated account by account with the owning team
 * **78% reduction in aged unposted cash** within three weeks of launching an automated daily cash reconciliation
 * **100K+ accounts and $1.5B+ in claims** tracked in one automated AR report with drill-down to the account level
 * **3,000+ stuck claims traced to a single root cause**, turning thousands of manual follow-ups into one system fix
@@ -37,6 +39,6 @@ I build automated reporting and reconciliation pipelines that turn messy billing
 
 ## Background
 
-Healthcare revenue cycle and reimbursement analytics for a national inpatient rehabilitation provider; earlier, data analysis and strategic planning for a small business and eight years in commercial lending (deal analysis and cash-flow modeling).
+Business Process Analyst III at Encompass Health, a national inpatient rehabilitation provider, focused on revenue cycle and reimbursement analytics; earlier, data analysis and strategic planning for a small business and eight years in commercial lending (deal analysis and cash-flow modeling).
 
 *All code samples use synthetic or public data. No patient or proprietary information is published here.*
